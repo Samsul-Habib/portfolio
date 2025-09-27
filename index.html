@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Md. Samsul Habib Shah — Portfolio</title>
+  <meta name="description" content="Portfolio of Md. Samsul Habib Shah — Data Science student at IIT Madras. Projects, skills and contact." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#7dd3fc}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,#071025 0%, #071b2a 100%);color:#e6eef6;line-height:1.5}
+    .container{max-width:1000px;margin:48px auto;padding:20px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{flex:0 0 110px;height:110px;border-radius:14px;background:linear-gradient(135deg,#1e293b,#0ea5a0);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:26px;color:#04202a}
+    h1{margin:0;font-size:28px}
+    .sub{color:var(--muted);margin-top:6px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:22px}
+    .card{background:rgba(255,255,255,0.02);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .section-title{font-weight:600;margin-bottom:8px}
+    ul{margin:8px 0 0 18px}
+    a{color:var(--accent);text-decoration:none}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    .project{margin-bottom:12px}
+    footer{margin-top:22px;color:var(--muted);font-size:13px}
+    @media(max-width:880px){.grid{grid-template-columns:1fr} .avatar{width:84px;height:84px;font-size:20px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">H</div>
+      <div>
+        <h1>Md. Samsul Habib Shah</h1>
+        <div class="sub">BS in Data Science & Application — IIT Madras (2023–2027)</div>
+        <div class="sub">Based in Berhampore, West Bengal · +91-9749705607</div>
+        <div style="margin-top:8px"><a href="https://github.com/Samsul-Habib" target="_blank" rel="noopener">GitHub / Samsul-Habib</a> · <a href="https://shorturl.at/57NSs" target="_blank" rel="noopener">More</a></div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <div class="section-title">About</div>
+          <p>I'm a data science student and practitioner with hands-on experience building full-stack web apps, data analysis pipelines, and machine learning models. I enjoy turning messy data into actionable insights and shipping lightweight web tools that solve real problems.</p>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title">Selected Projects</div>
+
+          <div class="project">
+            <strong>Influencer & Sponsorship Management Platform</strong>
+            <div class="sub">Sep 2024 — Nov 2024</div>
+            <p>Full-stack app to manage sponsorship campaigns, influencer participation and admin dashboards. Features automated email notifications and campaign moderation.</p>
+            <div><a href="https://github.com/Samsul-Habib/MAD_2-project" target="_blank" rel="noopener">GitHub — MAD_2-project</a></div>
+          </div>
+
+          <div class="project">
+            <strong>FMGE results EDA & web app</strong>
+            <p>Extracted official PDF results using <code>pdfplumber</code>, performed EDA and built a small web app to fetch candidate results by roll number. Stack: Python, MySQL, Pandas.</p>
+          </div>
+
+          <div class="project">
+            <strong>Heart-attack parameter analysis (EDA)</strong>
+            <p>Exploratory analysis to identify dominating parameters across age groups. Tools: Pandas, Seaborn.</p>
+          </div>
+
+          <div class="project">
+            <strong>Netflix shows analysis</strong>
+            <p>Collected data from Kaggle and performed analysis & visualizations to surface trends in content and release patterns.</p>
+          </div>
+
+          <div class="project">
+            <strong>Mess tenant payment web app</strong>
+            <p>A minimal web app for tenants to record rent and electricity bills. Tech: Bottle (Python), MySQL, HTML/CSS.</p>
+          </div>
+
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title">Achievements & Certificates</div>
+          <ul>
+            <li>INSPIRE scholarship recipient (Higher secondary → B.Sc final year)</li>
+            <li>Participated in Quantageddon (IIT Madras) — model to predict next-day opening stock price</li>
+            <li>Completed 'Implementing AI using Azure' workshop</li>
+          </ul>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="card">
+          <div class="section-title">Skills</div>
+          <div class="skills">
+            <span class="chip">Python</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Machine Learning</span>
+            <span class="chip">HTML/CSS/JS</span>
+            <span class="chip">Web Scraping</span>
+            <span class="chip">MySQL / PostgreSQL</span>
+            <span class="chip">Pandas / Seaborn</span>
+            <span class="chip">Linux</span>
+            <span class="chip">Excel / Power BI</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title">Education</div>
+          <div style="margin-bottom:8px"><strong>IIT Madras</strong><br/>BS in Data Science & Application — 2023–2027 (cgpa 8.69)</div>
+          <div style="margin-bottom:8px"><strong>Presidency University, Kolkata</strong><br/>B.Sc in Physics — 2019–2022 (cgpa 7.54)</div>
+          <div><strong>Gorabazar I.C. Institution</strong><br/>Higher Secondary — 2017–2019 (91.2%)</div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title">Contact</div>
+          <div class="sub">Phone: +91-9749705607</div>
+          <div class="sub">Email (in page source): <!--email_off-->23f2004295@ds.study.iitm.ac.in<!--/email_off--></div>
+          <div style="margin-top:8px"><a href="mailto:23f2004295@ds.study.iitm.ac.in">Send an email</a></div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div>Resume and additional links included in repo and short links. Built with ❤️ — feel free to fork or suggest improvements.</div>
+    </footer>
+
+    <!-- Also include the email snippet plainly in the HTML as requested: -->
+    <!--email_off-->23f2004295@ds.study.iitm.ac.in<!--/email_off-->
+  </div>
+</body>
+</html>
